@@ -1,2 +1,0 @@
- - [Development team](https://github.com/MySuiLab/MySuiOJ/wiki/Development-team)
- - [Installation](https://github.com/MySuiLab/MySuiOJ/wiki/Installation)
